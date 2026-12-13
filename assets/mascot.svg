@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 230" width="400" height="460">
+  <!-- Hoppy Acorn mascot: a round, friendly acorn with a bouncy cap -->
+  <g id="feet" fill="#8a5a33">
+    <ellipse cx="78" cy="218" rx="16" ry="8"/>
+    <ellipse cx="122" cy="218" rx="16" ry="8"/>
+  </g>
+  <g id="nut">
+    <path d="M36 96C36 170 64 212 100 214C136 212 164 170 164 96Z" fill="#eaa75a"/>
+    <path d="M52 104C54 150 70 186 96 196C74 178 64 146 64 104Z" fill="#f6c88a" opacity=".9"/>
+    <path d="M100 214c-6-2-10-8-10-14 4 4 16 4 20 0 0 6-4 12-10 14z" fill="#c9823f"/>
+  </g>
+  <g id="face">
+    <ellipse cx="76" cy="138" rx="14" ry="16" fill="#fff"/>
+    <ellipse cx="124" cy="138" rx="14" ry="16" fill="#fff"/>
+    <circle cx="78" cy="141" r="8" fill="#2b2140"/><circle cx="126" cy="141" r="8" fill="#2b2140"/>
+    <circle cx="81" cy="137" r="3" fill="#fff"/><circle cx="129" cy="137" r="3" fill="#fff"/>
+    <ellipse cx="60" cy="166" rx="11" ry="7" fill="#ff7f8e" opacity=".55"/>
+    <ellipse cx="140" cy="166" rx="11" ry="7" fill="#ff7f8e" opacity=".55"/>
+    <path d="M86 166q14 16 28 0" stroke="#2b2140" stroke-width="6" fill="none" stroke-linecap="round"/>
+  </g>
+  <g id="cap">
+    <path d="M100 40C104 28 112 20 122 16" stroke="#6e4424" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <path d="M118 22c10-14 30-16 40-6-12 10-26 12-40 6z" fill="#6cc15a"/>
+    <clipPath id="capclip"><path d="M22 102C22 56 58 32 100 32S178 56 178 102Z"/></clipPath>
+    <path d="M22 102C22 56 58 32 100 32S178 56 178 102Z" fill="#9a6236"/>
+    <path clip-path="url(#capclip)" d="M-80 20l90 90M-62 20l90 90M-44 20l90 90M-26 20l90 90M-8 20l90 90M10 20l90 90M28 20l90 90M46 20l90 90M64 20l90 90M82 20l90 90M100 20l90 90M118 20l90 90M136 20l90 90M154 20l90 90M172 20l90 90M190 20l90 90M20 20l-90 90M38 20l-90 90M56 20l-90 90M74 20l-90 90M92 20l-90 90M110 20l-90 90M128 20l-90 90M146 20l-90 90M164 20l-90 90M182 20l-90 90M200 20l-90 90M218 20l-90 90M236 20l-90 90M254 20l-90 90M272 20l-90 90M290 20l-90 90" stroke="#86532c" stroke-width="3" fill="none"/>
+    <ellipse cx="100" cy="104" rx="84" ry="12" fill="#7a4a26"/>
+  </g>
+</svg>
